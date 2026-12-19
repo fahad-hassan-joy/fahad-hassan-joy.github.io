@@ -3,7 +3,7 @@
 # 👋 Hi, I'm Fahad Hassan Joy
 ### 💻 Web Developer · ✨ Smooth UI Builder · 🚀 Full-Stack Enthusiast
 
-[![Portfolio](https://shields.io🌐_Live_Portfolio-Visit_Site-0077B5?style=for-the-badge)](https://github.io)
+[![Portfolio](https://shields.io)](https://github.io)
 [![GitHub](https://shields.io)](https://github.com)
 [![LinkedIn](https://shields.io)](https://linkedin.com)
 
