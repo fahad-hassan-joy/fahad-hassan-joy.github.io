@@ -77,7 +77,7 @@ I'm a **Computer Science & Engineering** student at **IUBAT** and a **Web Develo
 
 - 🌐 **Portfolio:** [fahad-hassan-joy.github.io/fahad-hassan-joy-portfolio](https://github.io)
 - 🐙 **GitHub:** [@fahad-hassan-joy](https://github.com)
-- 💼 **LinkedIn:** Connect on LinkedIn
+- 💼 **LinkedIn:** [Connect on LinkedIn](https://linkedin.com)
 
 ---
 <div align="center">
