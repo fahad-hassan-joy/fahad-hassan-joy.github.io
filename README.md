@@ -3,9 +3,11 @@
 # 👋 Hi, I'm Fahad Hassan Joy
 ### 💻 Web Developer · ✨ Smooth UI Builder · 🚀 Full-Stack Enthusiast
 
-[![Portfolio](https://shields.io)](https://github.io)
-[![GitHub](https://shields.io)](https://github.com)
-[![LinkedIn](https://shields.io)](https://linkedin.com)
+<p>
+  <a href="https://github.io"><kbd>🌐 Live Portfolio</kbd></a> •
+  <a href="https://github.com"><kbd>🐙 GitHub Profile</kbd></a> •
+  <a href="https://linkedin.com"><kbd>💼 LinkedIn</kbd></a>
+</p>
 
 </div>
 
@@ -13,7 +15,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Computer Science & Engineering** student at **IUBAT** and a **Web Developer** based in **Dhaka, Bangladesh** 🇧🇩. Currently working as a **Software Engineer Intern** at **Akij Group** and **Artois Technology Limited**, I focus on building fast, responsive, and polished web applications.
+I'm a **Computer Science & Engineering** student at **IUBAT** and a **Web Developer** based in **Dhaka, Bangladesh**. Currently working as a **Software Engineer Intern** at **Akij Group** and **Artois Technology Limited**, I focus on building fast, responsive, and polished web applications.
 
 - 🎨 **Front-End Craft:** Responsive layouts, glassmorphism UI, and smooth animations.
 - ⚙️ **Back-End Logic:** PHP & Laravel apps, REST APIs, caching, and MySQL database features.
@@ -23,24 +25,9 @@ I'm a **Computer Science & Engineering** student at **IUBAT** and a **Web Develo
 
 ## 🛠️ Tech Stack & Toolbox
 
-### **Front-End & Graphics**
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
-![JavaScript](https://shields.io)
-![WebGL](https://shields.io)
-![HLS.js](https://shields.io)
-
-### **Back-End & Database**
-![PHP](https://shields.io)
-![Laravel](https://shields.io)
-![MySQL](https://shields.io)
-![REST API](https://shields.io)
-
-### **Tools & Design**
-![Git](https://shields.io)
-![GitHub](https://shields.io)
-![Postman](https://shields.io)
-![Figma](https://shields.io)
+- **Front-End & Graphics:** `HTML5` `CSS3` `JavaScript` `WebGL` `HLS.js`
+- **Back-End & Database:** `PHP` `Laravel` `MySQL` `REST APIs` `Caching`
+- **Tools & Design:** `Git` `GitHub` `Postman` `Figma` `Canvas` `SVG`
 
 ---
 
