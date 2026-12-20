@@ -185,6 +185,8 @@ footer .loc{margin-top:12px;font-size:13.5px;font-weight:600;color:var(--text)}
 .form-actions .btn{flex:1 1 200px;justify-content:center;cursor:pointer;font-family:inherit}
 footer .loc{margin-top:12px;font-size:13.5px;font-weight:600;color:var(--text)}
 @media(max-width:640px){.email-box{border-radius:18px;padding:12px 16px}}
+  var cp=document.getElementById("copy-email");
+  if(cp){cp.addEventListener("click",function(){var em=document.getElementById("email-text").textContent.trim();navigator.clipboard.writeText(em).then(function(){cp.textContent="Copied! ✓";setTimeout(function(){cp.textContent="Copy Email"},2000)})})}
 
 .rv.in{opacity:1;transform:none}
 @media (max-width:640px){section{padding:64px 0}#burger{display:grid;place-items:center}.links{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;align-items:stretch;background:var(--bg);padding:10px 22px 16px;border-bottom:1px solid var(--line)}.links.open{display:flex}.links a{padding:12px}}
