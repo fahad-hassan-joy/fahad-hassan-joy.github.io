@@ -36,3 +36,5 @@
   document.querySelectorAll(".bar").forEach(function(b){b.querySelector("span").textContent="0%";bo.observe(b)});
   document.getElementById("cf").addEventListener("submit",function(e){e.preventDefault();var f=e.target,t="Hi Fahad, I’m "+f.n.value+" ("+f.e.value+").\n"+f.m.value;var a=document.createElement("a");a.href="https://wa.me/8801936139868?text="+encodeURIComponent(t);a.target="_blank";a.rel="noopener";a.click()});
 })();
+  var cp=document.getElementById("copy-email");
+  if(cp){cp.addEventListener("click",function(){var em=document.getElementById("email-text").textContent.trim();navigator.clipboard.writeText(em).then(function(){cp.textContent="Copied! ✓";setTimeout(function(){cp.textContent="Copy Email"},2000)})})}
