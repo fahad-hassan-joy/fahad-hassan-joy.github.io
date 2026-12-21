@@ -22,6 +22,9 @@ I'm a **Computer Science & Engineering** student at **IUBAT** and a **Web Develo
 - ⚡ **Real-Time Apps:** Live data integration, weather dashboards, and HLS streaming players.
 
 ---
+## 📸 Screenshots
+![fahad-hassan-joy.github.io Screenshot 1](<Screenshot of fahad-hassan-joy.github.io.png>)
+![fahad-hassan-joy.github.io Screenshot 2](<Screenshot of fahad-hassan-joy.github.io (2).png>)
 
 ## 🛠️ Tech Stack & Toolbox
 
