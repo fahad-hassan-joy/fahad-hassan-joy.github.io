@@ -24,7 +24,7 @@ I'm a **Computer Science & Engineering** student at **IUBAT** and a **Web Develo
 ---
 ## 📸 Screenshots
 ![fahad-hassan-joy.github.io Screenshot 1](<Screenshot of fahad-hassan-joy.github.io.png>)
-![fahad-hassan-joy.github.io Screenshot 2](<Screenshot of fahad-hassan-joy.github.io (2).png>)
+![fahad-hassan-joy.github.io Screenshot 3](<Screenshot of fahad-hassan-joy.github.io (3).png>)
 
 ## 🛠️ Tech Stack & Toolbox
 
